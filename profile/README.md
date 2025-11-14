@@ -4,6 +4,26 @@ This guide outlines how we expect all contributors — across all domains (softw
 
 ---
 
+## Workflow Simplified
+
+**1. Everything starts with an Issue**
+Every change in a repo must be tracked. Before writing code, check the **Issues** tab (see *RoboWars2025* for examples).
+* **If the task exists:** Open it and assign yourself to it.
+* **If it doesn't exist:** Create a new Issue, describe the task, and assign yourself.
+
+**2. Create a Branch**
+Never push directly to `main`. You must work in a separate branch.
+* **Easy Method:** Go to the Issue page → "Development" section (right sidebar) → Click **"Create a branch"**.
+* **Manual Method:** Create a branch from the repo homepage using the naming convention below.
+
+**3. Code & Pull Request (PR)**
+Make your changes in your specific branch. When the task is done:
+1.  Open a **Pull Request (PR)** from your branch to the `main` branch.
+2.  In the PR description, you **must** mention the Issue number (e.g., "Closes #12" or "Fixes #12").
+3.  Assign your Lead as the **Reviewer**.
+
+---
+
 ## 🔁 Git & Workflow Policy
 
 ### 🔸 Issue-Driven Development
